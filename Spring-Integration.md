@@ -7,6 +7,6 @@ Declare bean:
 </beans>
 ```
 
-Available bean properties:
-* `configurationUrl`: delimited list of urls (`classpath:`, `http://...`, `file:/...`)
-* `configurationUrls`: Spring List of configuration file urls.
+*Bean properties:*
+* `configurationUrl`: delimited list of urls (`classpath:`, `http://...`, `file:/...`). Default value is `classpath:jmxexporter.json`. Optional.
+* `configurationUrls`: Spring List of configuration file urls. Optional.
