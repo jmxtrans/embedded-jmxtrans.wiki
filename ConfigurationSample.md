@@ -1,3 +1,4 @@
+Configuration samples
 
 # Query configuration
 
