@@ -1,5 +1,25 @@
 Configuration samples
 
+# Configuration structure
+
+Key configuration nodes are ```"queries"``` and ```"outputwriters"``` JSON nodes. ```"outputwriters"``` can be defined at the root level and at each query level.
+
+
+ ```json
+{
+  "queries": [
+    ...
+  ],
+  "outputWriters": [
+    ...
+  ],
+  "queryIntervalInSeconds": 15,
+  "numQueryThreads": 1,
+  "exportIntervalInSeconds": 30
+}
+ ```
+
+
 # Query configuration
 
 ## Simple mono-valued attribute query
