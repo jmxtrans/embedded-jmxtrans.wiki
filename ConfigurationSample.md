@@ -59,7 +59,7 @@ Configuration samples
 
 ## Graphite configuration
 
-````json
+ ```json
 {
   "@class": "org.jmxexporter.output.GraphiteWriter",
   "settings": {
@@ -67,7 +67,7 @@ Configuration samples
     "port": "${graphite.port:2003}"
   }
 }
-````
+ ```
 
 # Detailed Sample
 
