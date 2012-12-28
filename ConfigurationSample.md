@@ -55,6 +55,19 @@ Configuration samples
 }
  ```
 
+# Output Writer Configuration
+
+## Graphite configuration
+
+````json
+{
+  "@class": "org.jmxexporter.output.GraphiteWriter",
+  "settings": {
+    "host": "${graphite.host:localhost}",
+    "port": "${graphite.port:2003}"
+  }
+}
+````
 
 # Detailed Sample
 
