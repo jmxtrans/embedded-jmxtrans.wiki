@@ -1,6 +1,9 @@
+JMX Exporter uses an expression language based on property placeholders (e.g. "`{graphite.host:2003}`", ObjectName properties (e.g. "`%name%`") and _basic functions_ (e.g. "`#canonical_hostname#`").
+
+
 # Property placeholders
 
-JMX Exporter supports property placeholders with the ```{prop-name[:default-value]}``` syntax. 
+JMX Exporter supports property placeholders with the `{prop-name[:default-value]}` syntax. 
 
 The `default-value` is optional. An exception is raised if no default value is defined and the property placeholder is not found.
 
@@ -10,7 +13,7 @@ Environment variables are looked-up in the following order:
 1. JVM environment variables (```System.getenv("graphite.host")```)
 1. JVM environment variables after a "to-upper-case + dot-to-underscore" transformation (```System.getenv("GRAPHITE_HOST")```)
 
-# JMX ObjectName based variables
+# JMX ObjectName properties based variables
 
 Query `resultAlias` support usage of ObjectName properties with the `%myproperty%` syntax.
 
