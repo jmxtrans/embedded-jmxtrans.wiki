@@ -22,7 +22,7 @@ ObjectName property values are escaped with the following rules:
 * If a value of a property is escaped with double quotes (see ```ObjectName.quote(value)```), the double quotes are removed from the JMX Exporter resolved value (e.g. if ```"mydatasource"``` -> ```mydatasource```).
 * Non alpha-numeric letters are replaced by underscore: ```'_'``` (e.g. ```jdbc/my-datasource``` -> ```jdbc_my_datasource```).
 
-## Sample of ObjectName property usage in query `resultAlias`
+*Sample of ObjectName property usage in query `resultAlias`*
 
 Configuration:
 
@@ -44,9 +44,9 @@ And `resultAlias` will be:
 tomcat.datasource.localhost._.jdbc_my_datasource
 ```
 
-# 'functions'
+# Functions
 
-JMX exporter supports basic functions with "```#```" based expressions like "```#my_function#```".
+JMX exporter supports _basic functions_ with "```#```" based expressions like "```#my_function#```".
 
 List of out-of-the-box functions:
 
