@@ -1,4 +1,6 @@
-Add the following dependency to your ```pom.xml````
+**NOTE: artifacts are not yet deployed on Maven Central repository nor on (http://oss.sonatype.org/)**
+
+Add the following dependency to your `pom.xml`
 :
 
 ```xml
