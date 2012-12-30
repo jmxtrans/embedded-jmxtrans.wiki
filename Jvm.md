@@ -1,5 +1,5 @@
 * JMX Exporter configuration URL: `classpath:org/jmxexporter/config/jvm-sun-hotspot.json`
-* Source: [tomcat-6.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxexporter/config/jvm-sun-hotspot.json)
+* Source: [jvm-sun-hotspot.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxexporter/config/jvm-sun-hotspot.json)
 * Collected Metrics
  * Memory: heap and non heap usage
  * Garbage Collectors
