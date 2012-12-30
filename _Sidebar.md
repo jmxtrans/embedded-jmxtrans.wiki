@@ -1,6 +1,10 @@
 * [[Configuration]]
 * ... [[Expression Language]]
 * ... [[Configuration Sample]]
+* [[Output Writers]]
+* ... [[Graphite Writer]]
+* ... [[SLF4J Writer]]
+* ... [[Console Writer]]
 * Integration
 * ... [[Maven Setup]]
 * ... [[Spring Integration]]
