@@ -1,4 +1,4 @@
-Configuration samples
+JMX Exporter configuration uses JSON and supports an [[Expression Language]].
 
 # Configuration structure
 
