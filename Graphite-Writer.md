@@ -25,6 +25,8 @@ Send metrics to a Graphite.
 
 JMX Exporter works well with cloud based monitoring solutions like [Hosted Graphite](http://www.hostedgraphite.com/). 
 
+You just have to prefix your metrics name by your Hosted Graphite API Key available on you Hosted Graphite [Account page](http://www.hostedgraphite.com/accounts/profile/#apikey).
+
 Sample configuration:
 
 ```json
@@ -39,3 +41,7 @@ Sample configuration:
   }
 ]
 ````
+
+Hosted Graphite API Key available on you Hosted Graphite [Account page](http://www.hostedgraphite.com/accounts/profile/#apikey)
+
+![Hosted Graphite Account Page - API Key](img/hosted-graphite-account-api-key.png)
