@@ -1,8 +1,11 @@
-Send metrics to a Graphite.
+Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
+
+* Source [GraphiteWriter.java](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/java/org/jmxexporter/output/GraphiteWriter.java) [javadoc](http://cyrille-leclerc.github.com/jmxexporter/apidocs/index.html?org/jmxexporter/output/GraphiteWriter.html)
+* The Graphite Writer uses the [Carbon Plan Text protocol](http://graphite.readthedocs.org/en/0.9.10/feeding-carbon.html#the-plaintext-protocol) over TCP/IP
 
 ## Settings
  * `host`: hostname or ip address of the Graphite server. Mandatory
- * `port`: listen port for the TCP Plain Text Protocol of the Graphite server. Optional, default value: `2003`.
+ * `port`: listen port for the TCP Carbon Plain Text Protocol of the Graphite server. Optional, default value: `2003`.
  * `namePrefix`: prefix append to the metrics name. Optional, default value: `servers.#hostname#.`.
 
 ## Sample configuration
