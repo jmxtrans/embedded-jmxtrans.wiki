@@ -1,0 +1,21 @@
+* JMX Exporter configuration URL: `classpath:org/jmxexporter/config/jvm-sun-hotspot.json`
+* Source: [tomcat-6.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxexporter/config/jvm-sun-hotspot.json)
+* Collected Metrics
+ * Memory: heap and non heap usage
+ * Garbage Collectors
+ * Threads
+ * Operating System: CPU, memory, file descriptors
+ * Process: uptime
+* Spring configuration:
+```xml
+<bean id="jmxExporter" class="org.jmxexporter.JmxExporterFactory">
+  <property name="configurationUrls">
+    <list>
+      <value>classpath:org/jmxexporter/config/jvm-sun-hotspot.json</value>
+      ...
+    </list>
+  </property>
+</bean>
+```
+
+**Note**: configuration templates are generic and may not exactly fit your needs but are always useful for copy/paste.
