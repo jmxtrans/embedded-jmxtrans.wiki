@@ -1,6 +1,10 @@
+Information to monitor Jmx Exporter health
 
+# JmxExporter Health Monitoring MBean
 
-*Query Collection Duration*
+![VisualVM MBean](https://raw.github.com/wiki/cyrille-leclerc/jmxexporter/img/jmxexporter-visualvm-mbean.png)
+
+# Query Collection Duration
 
  * Should be < 150 micros
  * Graphite formula
@@ -8,7 +12,7 @@
 alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.CollectionDurationInNanos,servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.CollectionCount),0.001),"Query Collection Duration in micro")
 ```
 
-*Query Collection Duration*
+# Query Collection Duration
 
  * Should be < 60 micros
  * Graphite formula
