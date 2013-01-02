@@ -9,7 +9,7 @@ Information to monitor EmbeddedJmxTrans health
  * Should be < 150 micros
  * Graphite formula
 ```
-alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.CollectionDurationInNanos,servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.CollectionCount),0.001),"Query Collection Duration in micro")
+alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxtrans.jmxtrans.CollectionDurationInNanos,servers.<<SERVER_NAME>>.jmxtrans.jmxtrans.CollectionCount),0.001),"Query Collection Duration in micro")
 ```
 
 # Query Collection Duration
@@ -17,7 +17,7 @@ alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.Collect
  * Should be < 60 micros
  * Graphite formula
 ```
-alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.CollectionDurationInNanos,servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.CollectedMetricsCount),0.001),"Metric Collection Duration in micro") 
+alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxtrans.jmxtrans.CollectionDurationInNanos,servers.<<SERVER_NAME>>.jmxtrans.jmxtrans.CollectedMetricsCount),0.001),"Metric Collection Duration in micro") 
 ```
 
 
@@ -26,7 +26,7 @@ alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.Collect
  * Should be <= 175 micros for a Graphite Output and an average of 3 attributes collected per query
  * Graphite formula
 ```
-alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.ExportDurationInNanos,servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.ExportCount),0.001),"Query Results Export Duration in micro")
+alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxtrans.jmxtrans.ExportDurationInNanos,servers.<<SERVER_NAME>>.jmxtrans.jmxtrans.ExportCount),0.001),"Query Results Export Duration in micro")
 ```
 
 # Metric Result Export Duration
@@ -34,4 +34,4 @@ alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.ExportD
  * Should be <= 75 micros for a Graphite Output
  * Graphite formula
 ```
-alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.ExportDurationInNanos,servers.<<SERVER_NAME>>.jmxexporter.jmxExporter.ExportedMetricsCount),0.001),"Metric Result Export Duration in micro")```
+alias(scale(divideSeries(servers.<<SERVER_NAME>>.jmxtrans.jmxtrans.ExportDurationInNanos,servers.<<SERVER_NAME>>.jmxtrans.jmxtrans.ExportedMetricsCount),0.001),"Metric Result Export Duration in micro")```

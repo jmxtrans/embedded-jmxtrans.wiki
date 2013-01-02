@@ -8,7 +8,7 @@
  * Servlets
 * Spring configuration:
 ```xml
-<bean id="jmxExporter" class="org.jmxtrans.embedded.JmxExporterFactory">
+<bean id="jmxtrans" class="org.jmxtrans.embedded.EmbeddedJmxTransFactory">
   <property name="configurationUrls">
     <list>
       <value>classpath:org/jmxtrans/embedded/config/tomcat-6.json</value>

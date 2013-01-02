@@ -8,7 +8,7 @@
  * Process: uptime
 * Spring configuration:
 ```xml
-<bean id="jmxExporter" class="org.jmxtrans.embedded.JmxExporterFactory">
+<bean id="jmxExporter" class="org.jmxtrans.embedded.EmbeddedJmxTransFactory">
   <property name="configurationUrls">
     <list>
       <value>classpath:org/jmxtrans/embedded/config/jvm-sun-hotspot.json</value>
