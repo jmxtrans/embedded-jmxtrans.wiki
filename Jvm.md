@@ -1,5 +1,5 @@
-* JMX Exporter configuration URL: `classpath:org/jmxexporter/config/jvm-sun-hotspot.json`
-* Source: [jvm-sun-hotspot.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxexporter/config/jvm-sun-hotspot.json)
+* EmbeddedJmxTrans configuration URL: `classpath:org/jmxtrans/embedded/config/jvm-sun-hotspot.json`
+* Source: [jvm-sun-hotspot.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxtrans/embedded/config/jvm-sun-hotspot.json)
 * Collected Metrics
  * Memory: heap and non heap usage
  * Garbage Collectors
@@ -8,10 +8,10 @@
  * Process: uptime
 * Spring configuration:
 ```xml
-<bean id="jmxExporter" class="org.jmxexporter.JmxExporterFactory">
+<bean id="jmxExporter" class="org.jmxtrans.embedded.JmxExporterFactory">
   <property name="configurationUrls">
     <list>
-      <value>classpath:org/jmxexporter/config/jvm-sun-hotspot.json</value>
+      <value>classpath:org/jmxtrans/embedded/config/jvm-sun-hotspot.json</value>
       ...
     </list>
   </property>

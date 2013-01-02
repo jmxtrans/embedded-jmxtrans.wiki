@@ -1,4 +1,4 @@
-Information to monitor Jmx Exporter health
+Information to monitor EmbeddedJmxTrans health
 
 # JmxExporter Health Monitoring MBean
 

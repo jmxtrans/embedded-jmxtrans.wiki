@@ -1,5 +1,5 @@
-* JMX Exporter configuration URL: `classpath:org/jmxexporter/config/tomcat-6.json`
-* Source: [tomcat-6.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxexporter/config/tomcat-6.json)
+* EmbeddedJmxTrans configuration URL: `classpath:org/jmxtrans/embedded/config/tomcat-6.json`
+* Source: [tomcat-6.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxtrans/embedded/config/tomcat-6.json)
 * Collected Metrics
  * Thread Pools
  * Sessions
@@ -8,10 +8,10 @@
  * Servlets
 * Spring configuration:
 ```xml
-<bean id="jmxExporter" class="org.jmxexporter.JmxExporterFactory">
+<bean id="jmxExporter" class="org.jmxtrans.embedded.JmxExporterFactory">
   <property name="configurationUrls">
     <list>
-      <value>classpath:org/jmxexporter/config/tomcat-6.json</value>
+      <value>classpath:org/jmxtrans/embedded/config/tomcat-6.json</value>
       ...
     </list>
   </property>

@@ -1,9 +1,9 @@
-JMX Exporter uses an expression language based on property placeholders (e.g. "`{graphite.host:2003}`", ObjectName properties (e.g. "`%name%`") and _basic functions_ (e.g. "`#canonical_hostname#`").
+EmbeddedJmxTrans uses an expression language based on property placeholders (e.g. "`{graphite.host:2003}`", ObjectName properties (e.g. "`%name%`") and _basic functions_ (e.g. "`#canonical_hostname#`").
 
 
 # Property placeholders
 
-JMX Exporter supports property placeholders with the `{prop-name[:default-value]}` syntax. 
+EmbeddedJmxTrans supports property placeholders with the `{prop-name[:default-value]}` syntax. 
 
 The `default-value` is optional. An exception is raised if no default value is defined and the property placeholder is not found.
 
@@ -19,7 +19,7 @@ Query `resultAlias` support usage of ObjectName properties with the `%myproperty
 
 ObjectName property values are escaped with the following rules:
 
-* If a value of a property is escaped with double quotes (see ```ObjectName.quote(value)```), the double quotes are removed from the JMX Exporter resolved value (e.g. if ```"mydatasource"``` -> ```mydatasource```).
+* If a value of a property is escaped with double quotes (see ```ObjectName.quote(value)```), the double quotes are removed from the EmbeddedJmxTrans resolved value (e.g. if ```"mydatasource"``` -> ```mydatasource```).
 * Non alpha-numeric letters are replaced by underscore: ```'_'``` (e.g. ```jdbc/my-datasource``` -> ```jdbc_my_datasource```).
 
 *Sample of ObjectName property usage in query `resultAlias`*
@@ -46,7 +46,7 @@ tomcat.datasource.localhost._.jdbc_my_datasource
 
 # Functions
 
-JMX exporter supports _basic functions_ with "```#```" based expressions like "```#my_function#```".
+EmbeddedJmxTrans supports _basic functions_ with "```#```" based expressions like "```#my_function#```".
 
 List of out-of-the-box functions:
 

@@ -1,4 +1,4 @@
-JMX Exporter configuration uses JSON and supports an [[Expression Language]].
+EmbeddedJmxTrans configuration uses JSON and supports an [[Expression Language]].
 
 # Configuration structure
 
@@ -81,7 +81,7 @@ Key configuration nodes are ```"queries"``` and ```"outputwriters"``` JSON nodes
 
  ```json
 {
-  "@class": "org.jmxexporter.output.GraphiteWriter",
+  "@class": "org.jmxtrans.embedded.output.GraphiteWriter",
   "settings": {
     "host": "${graphite.host:localhost}",
     "port": "${graphite.port:2003}"
@@ -90,9 +90,9 @@ Key configuration nodes are ```"queries"``` and ```"outputwriters"``` JSON nodes
  ```
 Note: this sample uses property placeholders with the ```{prop-name[:default-value]}``` syntax. See [[Expression Language]].
 
-# JMX Exporter expression language
+# EmbeddedJmxTrans expression language
 
-JMX Exporter uses an expression language based on property placeholders (e.g. "`{graphite.host:2003}`", ObjectName properties (e.g. "`%name%`") and _basic functions_ (e.g. "`#canonical_hostname#`").
+EmbeddedJmxTrans uses an expression language based on property placeholders (e.g. "`{graphite.host:2003}`", ObjectName properties (e.g. "`%name%`") and _basic functions_ (e.g. "`#canonical_hostname#`").
 
 See [[Expression Language]].
 
@@ -148,10 +148,10 @@ See [[Expression Language]].
   ],
   "outputWriters": [
     {
-      "@class": "org.jmxexporter.output.Slf4jWriter"
+      "@class": "org.jmxtrans.embedded.output.Slf4jWriter"
     },
     {
-      "@class": "org.jmxexporter.output.GraphiteWriter",
+      "@class": "org.jmxtrans.embedded.output.GraphiteWriter",
       "settings": {
         "host": "${graphite.host:localhost}",
         "port": "${graphite.port:2003}"

@@ -6,8 +6,8 @@ Add the following dependency to your `pom.xml`
 ```xml
 <dependencies>
    <dependency>
-        <groupId>org.jmxexporter</groupId>
-        <artifactId>jmxexporter</artifactId>
+        <groupId>org.jmxtrans.embedded</groupId>
+        <artifactId>embedded-jmxtrans</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </dependency>
 </dependencies>

@@ -1,6 +1,6 @@
 Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
 
-* Source: [GraphiteWriter.java](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/java/org/jmxexporter/output/GraphiteWriter.java), [javadoc](http://cyrille-leclerc.github.com/jmxexporter/apidocs/index.html?org/jmxexporter/output/GraphiteWriter.html)
+* Source: [GraphiteWriter.java](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/java/org/jmxtrans/embedded/output/GraphiteWriter.java), [javadoc](http://cyrille-leclerc.github.com/jmxexporter/apidocs/index.html?org/jmxtrans/embedded/output/GraphiteWriter.html)
 * The Graphite Writer uses the [Carbon Plan Text protocol](http://graphite.readthedocs.org/en/0.9.10/feeding-carbon.html#the-plaintext-protocol) over TCP/IP
 
 ## Settings
@@ -12,7 +12,7 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
 ```json
 "outputWriters": [
   {
-    "@class": "org.jmxexporter.output.GraphiteWriter",
+    "@class": "org.jmxtrans.embedded.output.GraphiteWriter",
     "settings": {
       "host": "${graphite.host:localhost}",
       "port": "${graphite.port:2003}",
@@ -26,7 +26,7 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
 
 ![Hosted Graphite Logo](img/hosted-graphite-logo.png)
 
-JMX Exporter works well with cloud based monitoring solutions like [Hosted Graphite](http://www.hostedgraphite.com/). 
+EmbeddedJmxTrans works well with cloud based monitoring solutions like [Hosted Graphite](http://www.hostedgraphite.com/). 
 
 You just have to prefix your metrics name by your Hosted Graphite API Key available on you Hosted Graphite [Account page](http://www.hostedgraphite.com/accounts/profile/#apikey).
 
@@ -35,7 +35,7 @@ Sample configuration:
 ```json
 "outputWriters": [
   {
-    "@class": "org.jmxexporter.output.GraphiteWriter",
+    "@class": "org.jmxtrans.embedded.output.GraphiteWriter",
     "settings": {
       "host": "carbon.hostedgraphite.com",
       "port": 2003,
