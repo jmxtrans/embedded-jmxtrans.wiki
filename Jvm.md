@@ -1,5 +1,5 @@
 * EmbeddedJmxTrans configuration URL: `classpath:org/jmxtrans/embedded/config/jvm-sun-hotspot.json`
-* Source: [jvm-sun-hotspot.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxtrans/embedded/config/jvm-sun-hotspot.json)
+* Source: [jvm-sun-hotspot.json](https://github.com/jmxtrans/embedded-jmxtrans/blob/master/src/main/resources/org/jmxtrans/embedded/config/jvm-sun-hotspot.json)
 * Collected Metrics
  * Memory: heap and non heap usage
  * Garbage Collectors

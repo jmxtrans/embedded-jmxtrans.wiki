@@ -1,6 +1,6 @@
 Send metrics to a `stdout`.
 
-* Source: [ConsoleWriter.java](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/java/org/jmxtrans/embedded/output/ConsoleWriter.java), [javadoc](http://cyrille-leclerc.github.com/jmxexporter/apidocs/index.html?org/jmxtrans/embedded/output/ConsoleWriter.html)
+* Source: [ConsoleWriter.java](https://github.com/jmxtrans/embedded-jmxtrans/blob/master/src/main/java/org/jmxtrans/embedded/output/ConsoleWriter.java), [javadoc](http://jmxtrans.github.com/embedded-jmxtrans/apidocs/index.html?org/jmxtrans/embedded/output/ConsoleWriter.html)
 
 
 ## Settings

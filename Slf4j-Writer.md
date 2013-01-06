@@ -1,6 +1,6 @@
 Send metrics to a [SLF4J](http://www.slf4j.org/) appender.
 
-* Source: [Slf4jWriter.java](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/java/org/jmxtrans/embedded/output/Slf4jWriter.java), [javadoc](http://cyrille-leclerc.github.com/jmxexporter/apidocs/index.html?org/jmxtrans/embedded/output/Slf4jWriter.html)
+* Source: [Slf4jWriter.java](https://github.com/jmxtrans/embedded-jmxtrans/blob/master/src/main/java/org/jmxtrans/embedded/output/Slf4jWriter.java), [javadoc](http://jmxtrans.github.com/embedded-jmxtrans/apidocs/index.html?org/jmxtrans/embedded/output/Slf4jWriter.html)
 
 
 ## Settings

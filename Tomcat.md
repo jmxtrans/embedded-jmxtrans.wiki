@@ -1,5 +1,5 @@
 * EmbeddedJmxTrans configuration URL: `classpath:org/jmxtrans/embedded/config/tomcat-6.json`
-* Source: [tomcat-6.json](https://github.com/cyrille-leclerc/jmxexporter/blob/master/src/main/resources/org/jmxtrans/embedded/config/tomcat-6.json)
+* Source: [tomcat-6.json](https://github.com/jmxtrans/embedded-jmxtrans/blob/master/src/main/resources/org/jmxtrans/embedded/config/tomcat-6.json)
 * Collected Metrics
  * Thread Pools
  * Sessions

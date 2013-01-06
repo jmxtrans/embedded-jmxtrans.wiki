@@ -14,8 +14,8 @@
 * **Internals**
 * ... [[Implementation Decisions]]
 * ... [[Health Monitoring]]
-* [Latest javadocs](http://cyrille-leclerc.github.com/jmxexporter/apidocs/)
-* [Downloads](https://github.com/cyrille-leclerc/jmxexporter/downloads)
-* [Samples](https://github.com/cyrille-leclerc/jmxexporter-samples)
-* ... [Cocktail Web App] (https://github.com/cyrille-leclerc/jmxexporter-samples/tree/master/jmxexporter-webapp-coktail)
+* [Latest javadocs](http://jmxtrans.github.com/embedded-jmxtrans/apidocs/)
+* [Downloads](https://github.com/jmxtrans/embedded-jmxtrans/downloads)
+* [Samples](https://github.com/jmxtrans/embedded-jmxtrans-samples)
+* ... [Cocktail Web App] (https://github.com/jmxtrans/embedded-jmxtrans-samples/tree/master/embedded-jmxtrans-webapp-coktail)
 * [[License]]

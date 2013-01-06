@@ -2,7 +2,7 @@ Information to monitor EmbeddedJmxTrans health
 
 # JmxExporter Health Monitoring MBean
 
-![VisualVM MBean](https://raw.github.com/wiki/cyrille-leclerc/jmxexporter/img/jmxexporter-visualvm-mbean.png)
+![VisualVM MBean](https://raw.github.com/wiki/jmxtrans/embedded-jmxtrans/img/embedded-jmxtrans-visualvm-mbean.png)
 
 # Query Collection Duration
 
