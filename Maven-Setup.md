@@ -1,7 +1,6 @@
 **NOTE: artifacts are not yet deployed on Maven Central repository nor on (http://oss.sonatype.org/)**
 
-Add the following dependency to your `pom.xml`
-:
+Add the following dependency to your `pom.xml`:
 
 ```xml
 <dependencies>
@@ -13,4 +12,19 @@ Add the following dependency to your `pom.xml`
 </dependencies>
 ```
 
-TODO: describe snapshots repository on sonatype
+**Note:** embedded-jmxtrans is not yet available in Maven Central Repo, please download artifact from [oss.sonatype.org](https://oss.sonatype.org) snapshosts repo .
+
+```xml
+<repositories>
+    <repository>
+        <id>sonatype-nexus-snapshots</id>
+        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+        <releases>
+            <enabled>false</enabled>
+        </releases>
+        <snapshots>
+            <enabled>true</enabled>
+        </snapshots>
+    </repository>
+</repositories>
+```
