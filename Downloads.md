@@ -1,0 +1,2 @@
+* Release are published on Maven Central Repository under the groupId `org.jmxtrans.embedded`
+* Snapshots are published on [oss.sonatype.org snapshots repository](https://oss.sonatype.org/content/repositories/snapshots/org/jmxtrans/embedded/embedded-jmxtrans/)
