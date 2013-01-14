@@ -3,8 +3,12 @@ Declare bean:
 ```xml
 <beans ...
        xmlns:jmxtrans="http://www.jmxtrans.org/schema/embedded"
+       xmlns:context="http://www.springframework.org/schema/context"
        xsi:schemaLocation="...
+		http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.1.xsd
 		http://www.jmxtrans.org/schema/embedded http://www.jmxtrans.org/schema/embedded/jmxtrans-1.0.xsd">
+
+    <context:annotation-config/>
 
     <jmxtrans:jmxtrans>
         <jmxtrans:configuration>classpath:jmxtrans.json</jmxtrans:configuration>
@@ -15,7 +19,10 @@ Declare bean:
 </beans>
 ```
 
-**<jmxtrans:jmxtrans />**
+**NOTE:** Don't forget to declare `<context:annotation-config/>` to handle embedded-jmxtrans' lifecycle annotation `@PreDestroy` at shutdown.
+
+**`<jmxtrans:jmxtrans />`**
+
 * `id`: optional id of the Spring bean. Default "jmxtrans"
 * `configuration`: coma delimited list of urls (`classpath:`, `http://...`, `file:/...`). Default value is `classpath:jmxtrans.json, classpath:org/jmxtrans/embedded/config/jmxtrans-internals.json`. Optional.
 * `ignore-configuration-not-found`: Specifies if failure to find the JSON configuration resource location should be ignored.  Default is "false", meaning that if there is no file in the configuration specified an exception will be raised at runtime
