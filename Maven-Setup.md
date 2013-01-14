@@ -1,5 +1,3 @@
-**NOTE:** artifacts are not yet deployed on Maven Central repository.
-
 Add the following dependency to your `pom.xml`:
 
 ```xml
