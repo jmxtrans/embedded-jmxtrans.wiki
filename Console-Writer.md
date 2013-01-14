@@ -17,12 +17,14 @@ Send metrics to a `stdout`.
 
 ## Output
 
+Graphite's [Carbon Plan Text protocol](http://graphite.readthedocs.org/en/0.9.10/feeding-carbon.html#the-plaintext-protocol).
+
 Format:
 ```
-result.name<tab>epoch-in-millis<tab>value
+result.name<space>value<space>epoch-in-seconds
 ```
 
 Sample output:
 ```
-jvm.os.OpenFileDescriptorCount	1356910785672	96 
+jvm.os.OpenFileDescriptorCount 96 1356910785
 ```
