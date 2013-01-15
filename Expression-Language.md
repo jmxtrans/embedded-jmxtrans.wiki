@@ -1,4 +1,4 @@
-EmbeddedJmxTrans uses an expression language based on property placeholders (e.g. "`{graphite.host:2003}`", ObjectName properties (e.g. "`%name%`") and _basic functions_ (e.g. "`#canonical_hostname#`").
+EmbeddedJmxTrans uses an expression language based on property placeholders (e.g. "`${graphite.host:2003}`", ObjectName properties (e.g. "`%name%`") and _basic functions_ (e.g. "`#canonical_hostname#`").
 
 
 # Property placeholders
