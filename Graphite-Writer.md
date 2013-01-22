@@ -4,9 +4,10 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
 * The Graphite Writer uses the [Carbon Plan Text protocol](http://graphite.readthedocs.org/en/0.9.10/feeding-carbon.html#the-plaintext-protocol) over TCP/IP
 
 ## Settings
- * `host`: hostname or ip address of the Graphite server. Mandatory
+ * `host`: hostname or ip address of the Graphite server. Mandatory.
  * `port`: listen port for the TCP Carbon Plain Text Protocol of the Graphite server. Optional, default value: `2003`.
  * `namePrefix`: prefix append to the metrics name. Optional, default value: `servers.#hostname#.`.
+ * `enabled`: flag to enable/disable the writer. Optional, default value: `true`.
 
 ## Sample configuration
 ```json
@@ -17,6 +18,7 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
       "host": "${graphite.host:localhost}",
       "port": "${graphite.port:2003}",
       "namePrefix": "${graphite.namePrefix:servers.#hostname#.}"
+      "enabled": "${graphite.enabled:true}"
     }
   }
 ]
