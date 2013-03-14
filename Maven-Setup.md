@@ -18,15 +18,15 @@ embedded-jmxtrans releases are deployed on [Maven Central Repository](http://www
 
 **Snapshot Repository**
 
-embedded-jmxtrans snapshots are deployed on [Sonatype OSS Repository](https://oss.sonatype.org/). 
+`embedded-jmxtrans` snapshots are deployed on [jmxtrans CloudBees Repository](http://repository-jmxtrans.forge.cloudbees.com/snapshot/). 
 
-To use snapshots versions of embedded-jmxtrans in your project, declare Sonatype OSS Repository in your maven configuration (`pom.xml` or `settings.xml`).
+To use snapshots versions of embedded-jmxtrans in your project, declare jmxtrans CloudBees Repository in your maven configuration (`pom.xml` or `settings.xml`).
  
 ```xml
 <repositories>
     <repository>
-        <id>sonatype-nexus-snapshots</id>
-        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+        <id>cloudbees-jmxtrans-snapshots</id>
+        <url>http://repository-jmxtrans.forge.cloudbees.com/snapshot/</url>
         <releases>
             <enabled>false</enabled>
         </releases>
