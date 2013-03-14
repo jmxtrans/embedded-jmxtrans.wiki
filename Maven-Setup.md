@@ -13,7 +13,7 @@ Add the following dependency to your `pom.xml`:
 
 **Release Repository**
 
-embedded-jmxtrans releases are deployed on [Maven Central Repository](http://www.maven.org). You don't need to declare any additional repository in your maven configuration (`pom.xml` or `settings.xml`).
+`embedded-jmxtrans` releases are deployed on [Maven Central Repository](http://www.maven.org). You don't need to declare any additional repository in your maven configuration (`pom.xml` or `settings.xml`).
 
 
 **Snapshot Repository**
