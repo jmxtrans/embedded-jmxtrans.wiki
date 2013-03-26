@@ -62,13 +62,15 @@ Detailed sample
   ],
   "queryIntervalInSeconds": "${jmxtrans.queryIntervalInSeconds:30}",
   "numQueryThreads": "${jmxtrans.numQueryThreads:1}",
+  "numExportThreads": "${jmxtrans.numExportThreads:1}",
   "exportIntervalInSeconds": "${jmxtrans.exportIntervalInSeconds:5}",
   "exportBatchSize": "${jmxtrans.exportBatchSize:50}"
 }
  ```
 
-Default values (see [EmbeddedJmxTrans.java](https://github.com/jmxtrans/embedded-jmxtrans/blob/master/src/main/java/org/jmxtrans/embedded/EmbeddedJmxTrans.java#L109))
+Default values if nothing is declared in the json configuration file (see [EmbeddedJmxTrans.java](https://github.com/jmxtrans/embedded-jmxtrans/blob/master/src/main/java/org/jmxtrans/embedded/EmbeddedJmxTrans.java#L109))
  * `queryIntervalInSeconds`: 30
- * `numQueryThreads`: 1,
+ * `numQueryThreads`: 1
+ * `numExportThreads`:1
  * `exportIntervalInSeconds`: 5
  * `exportBatchSize`: 50
