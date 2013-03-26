@@ -60,8 +60,15 @@ Detailed sample
       }
     }
   ],
-  "queryIntervalInSeconds": 15,
-  "numQueryThreads": 1,
-  "exportIntervalInSeconds": 30
+  "queryIntervalInSeconds": "${jmxtrans.queryIntervalInSeconds:30}",
+  "numQueryThreads": "${jmxtrans.numQueryThreads:1}",
+  "exportIntervalInSeconds": "${jmxtrans.exportIntervalInSeconds:5}",
+  "exportBatchSize": "${jmxtrans.exportBatchSize:50}"
 }
  ```
+
+Default values (see [EmbeddedJmxTrans.java](https://github.com/jmxtrans/embedded-jmxtrans/blob/master/src/main/java/org/jmxtrans/embedded/EmbeddedJmxTrans.java#L109))
+ * `queryIntervalInSeconds`: 30
+ * `numQueryThreads`: 1,
+ * `exportIntervalInSeconds`: 5
+ * `exportBatchSize`: 50
