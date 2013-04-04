@@ -8,6 +8,7 @@
 * **Integration**
 * ... [[Maven Setup]]
 * ... [[Spring Integration]]
+* ... [[Plain Java Servlet App Integration]]
 * [[Configuration Templates]]
 * ... [[Tomcat]]
 * ... [[JVM]]
