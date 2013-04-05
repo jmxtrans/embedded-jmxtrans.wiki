@@ -1,3 +1,5 @@
+**Note:** since version `1.0.6`
+
 Declare a `ServletContextListener`in the `web.xml` configuration file.
 
 ```xml
