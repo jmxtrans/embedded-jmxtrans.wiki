@@ -30,15 +30,14 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
 **Don't forget to add the jython library to your Maven pom.xml**
 
 ```xml
-<project...>
-    <dependencies>
-        <dependency>
-            <groupId>org.python</groupId>
-            <artifactId>jython</artifactId>
-            <version>2.5.3</version>
-        </dependency>
-    </dependencies>
-</project>
+  <dependencies>
+    <dependency>
+      <groupId>org.python</groupId>
+      <artifactId>jython</artifactId>
+      <version>2.5.3</version>
+    </dependency>
+    ...
+  </dependencies>
 ```
 
 ## Hosted Graphite Configuration
