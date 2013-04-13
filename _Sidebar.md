@@ -3,6 +3,7 @@
 * ... [[Configuration Sample]]
 * [[Output Writers]]
 * ... [[Graphite Writer]]
+* ... [[Graphite Pickle Writer]]
 * ... [[Librato Writer]]
 * ... [[SLF4J Writer]]
 * ... [[Console Writer]]
