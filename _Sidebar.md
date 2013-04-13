@@ -3,7 +3,7 @@
 * ... [[Configuration Sample]]
 * [[Output Writers]]
 * ... [[Graphite Writer]]
-* ... [[Librato Metrics Writer]]
+* ... [[Librato Writer]]
 * ... [[SLF4J Writer]]
 * ... [[Console Writer]]
 * **Integration**
