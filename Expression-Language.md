@@ -53,9 +53,11 @@ List of out-of-the-box functions:
 <table>
  <tr><th>Function</th><th>Description</th></tr>
  <tr><td> <code>#hostname#</code> </td><td> Value of <code>InetAddress.getLocalHost().getHostName()</code> </td></tr>
- <tr><td> <code>#escaped_hostname#</code> </td><td> same as <code>#hostname#</code> with "." replaced by "_" </td></tr>
+ <tr><td> <code>#reversed_hostname#</code> </td><td> Same as <code>#hostname#</code> in the reverse order (e.g. <code>server1.mycompany.com</code> -> <code>com.mycompany.server1</code>)</td></tr>
+ <tr><td> <code>#escaped_hostname#</code> </td><td> same as <code>#hostname#</code> with "." replaced by "_" (e.g. <code>server1.mycompany.com</code> -> <code>server1_mycompany_com</code>)</td></tr>
  <tr><td> <code>#canonical_hostname#</code> </td><td> Value of <code>InetAddress.getLocalHost().getCanonicalHostName()</code> </td></tr>
- <tr><td> <code>#escaped_canonical_hostname#</code> </td><td> same as <code>#canonical_hostname#</code> with "." replaced by "_" </td></tr>
+ <tr><td> <code>#reversed_canonical_hostname#</code> </td><td> same as <code>#canonical_hostname#</code> in the reverse order (e.g. <code>server1.mycompany.com</code> -> <code>com.mycompany.server1</code>) </td></tr>
+ <tr><td> <code>#escaped_canonical_hostname#</code> </td><td> same as <code>#canonical_hostname#</code> with "." replaced by "_" (e.g. <code>server1.mycompany.com</code> -> <code>server1_mycompany_com</code>)</td></tr>
  <tr><td> <code>#hostaddress#</code> </td><td> Value of <code>InetAddress.getLocalHost().getHostAddress()</code> </td></tr>
  <tr><td> <code>#escaped_hostaddress#</code> </td><td> same as <code>#hostaddress#</code> with "." replaced by "_" </td></tr>
  </table>
