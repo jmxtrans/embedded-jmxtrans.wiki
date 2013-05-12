@@ -1,6 +1,13 @@
-# Version 1.0.7: ongoing ...
+# Version 1.0.8: ongoing
 
-# Version 1.0.6: 2013/05/13
+# Version 1.0.7: 2013/05/12
+
+* Output - Graphite HTTP Protocol as described in [http post interface for graphite / carbon
+](https://answers.launchpad.net/graphite/+question/213436) thanks to [@simon_mazas](https://github.com/simonmazas).
+* New expression language functions: `#reversed_hostname#`, `#reversed_canonical_hostname#`. See [Expression Language / Functions](https://github.com/jmxtrans/embedded-jmxtrans/wiki/Expression-Language#functions).
+
+# Version 1.0.6: 2013/04/13
+
 * Output - Support [Graphite Pickle Protocol](https://github.com/jmxtrans/embedded-jmxtrans/wiki/Graphite-Pickle-Writer)
 * Output - Support [Librato Monitoring Service](https://github.com/jmxtrans/embedded-jmxtrans/wiki/Librato-Writer)
 * Integration - new [Plain Java Servlet application](https://github.com/jmxtrans/embedded-jmxtrans/wiki/Plain-Java-Servlet-Integration) integration
