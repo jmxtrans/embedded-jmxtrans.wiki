@@ -3,7 +3,7 @@
 # Version 1.0.7: 2013/05/12
 
 * Output - Graphite HTTP Protocol as described in [http post interface for graphite / carbon
-](https://answers.launchpad.net/graphite/+question/213436) thanks to [@simon_mazas](https://github.com/simonmazas).
+](https://answers.launchpad.net/graphite/+question/213436) thanks to [@simonmazas](https://github.com/simonmazas).
 * New expression language functions: `#reversed_hostname#`, `#reversed_canonical_hostname#`. See [Expression Language / Functions](https://github.com/jmxtrans/embedded-jmxtrans/wiki/Expression-Language#functions).
 
 # Version 1.0.6: 2013/04/13
