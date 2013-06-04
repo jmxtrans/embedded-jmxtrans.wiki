@@ -60,7 +60,6 @@ Key configuration nodes are ```"queries"``` and ```"outputwriters"``` JSON nodes
     }
   ]
 }
-
  ```
 
 ## Mono composite/multi-valued attribute query
