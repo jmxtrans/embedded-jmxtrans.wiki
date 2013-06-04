@@ -34,12 +34,33 @@ Key configuration nodes are ```"queries"``` and ```"outputwriters"``` JSON nodes
 
 ## Multi mono-valued attributes attribute query
 
+### Compact style ###
+
  ```json
 {
   "objectName": "java.lang:type=GarbageCollector,name=PS MarkSweep",
   "resultAlias": "jvm.gc.ps-marksweep",
   "attributes": ["CollectionCount", "CollectionTime"]
 }
+ ```
+
+### Expanded style with attribut ealias ###
+ ```json
+{
+  "objectName": "java.lang:type=GarbageCollector,name=PS MarkSweep",
+  "resultAlias": "jvm.gc.ps-marksweep",
+  "attributes": [
+    {
+      "name": "CollectionCount",
+      "resultAlias": "collection-count"
+    },
+    {
+      "name": "CollectionTime",
+      "resultAlias": "collection-time"
+    }
+  ]
+}
+
  ```
 
 ## Mono composite/multi-valued attribute query
