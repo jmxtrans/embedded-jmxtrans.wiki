@@ -44,7 +44,7 @@ Key configuration nodes are ```"queries"``` and ```"outputwriters"``` JSON nodes
 }
  ```
 
-### Expanded style with attribut ealias ###
+### Expanded style with attribute alias ###
  ```json
 {
   "objectName": "java.lang:type=GarbageCollector,name=PS MarkSweep",
