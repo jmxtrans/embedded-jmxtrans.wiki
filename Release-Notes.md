@@ -1,4 +1,10 @@
-# Version 1.0.8: ongoing
+# Version 1.0.9: ongoing
+
+
+
+# Version 1.0.8: 2013/06/23
+
+* Fix - `GraphiteWriter` and `GraphitePickleWriter` don't perfoem the hostname -> ip-address DNS resolution each time a new socket is created.
 
 # Version 1.0.7: 2013/05/12
 
