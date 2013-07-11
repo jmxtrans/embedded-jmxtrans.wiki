@@ -17,7 +17,7 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
     "settings": {
       "host": "${graphite.host:localhost}",
       "port": "${graphite.port:2003}",
-      "namePrefix": "${graphite.namePrefix:servers.#hostname#.}"
+      "namePrefix": "${graphite.namePrefix:servers.#hostname#.}",
       "enabled": "${graphite.enabled:true}"
     }
   }
