@@ -6,8 +6,8 @@
 * ... [[Graphite Pickle Writer]]
 * ... [[Librato Writer]]
 * ... [[SLF4J Writer]]
-* ... [[Console Writer]]
 * ... [[Stackdriver Writer]]
+* ... [[Console Writer]]
 * **Integration**
 * ... [[Maven Setup]]
 * ... [[Spring Integration]]
