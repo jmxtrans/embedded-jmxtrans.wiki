@@ -7,6 +7,7 @@
 * ... [[Librato Writer]]
 * ... [[SLF4J Writer]]
 * ... [[Stackdriver Writer]]
+* ... [[CopperEgg Writer]]
 * ... [[Console Writer]]
 * **Integration**
 * ... [[Maven Setup]]
