@@ -23,7 +23,7 @@ Add `embedded-jmxtrans` dependency
 <dependency>
     <groupId>org.jmxtrans.embedded</groupId>
     <artifactId>embedded-jmxtrans</artifactId>
-    <version>1.0.8</version>
+    <version>1.0.9</version>
 </dependency>
 ```
 
@@ -44,8 +44,6 @@ Declare `<jmxtrans:jmxtrans>` in your Spring configuration :
     </jmxtrans:jmxtrans>
 </beans>
 ```
-
-**NOTE:** Before version 1.0.1, don't forget to declare `<context:annotation-config/>` to handle embedded-jmxtrans' lifecycle annotation `@PreDestroy` at shutdown.
 
 ### Configure writers
 
