@@ -5,7 +5,7 @@ Add the following dependency to your `pom.xml`:
    <dependency>
         <groupId>org.jmxtrans.embedded</groupId>
         <artifactId>embedded-jmxtrans</artifactId>
-        <version>1.0.8</version>
+        <version>1.0.9</version>
     </dependency>
 </dependencies>
 ```
