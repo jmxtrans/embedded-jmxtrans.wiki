@@ -1,6 +1,7 @@
-# Version 1.0.9: ongoing
+# Version 1.0.9: 2013/08/05
 
-
+* Output - new [Stackdriver Writer](Stackdriver-Writer) by @ekilby 
+* Output - new [CopperEgg Writer](Copperegg-writer) by @sjohnsoncopperegg 
 
 # Version 1.0.8: 2013/06/23
 
