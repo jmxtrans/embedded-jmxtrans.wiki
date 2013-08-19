@@ -4,10 +4,11 @@ Send metrics to [Stackdriver](https://custom-gateway.stackdriver.com/) monitorin
 * The Stackdriver Writer uses the [POST /v1/custom](https://custom-gateway.stackdriver.com/v1/custom) HTTP API.
 
 ### Settings
+
  * `url`: Stackdriver server URL. Optional, default value: `https://custom-gateway.stackdriver.com/v1/custom`.
- * `token`: Stackdriver API key: mandatory
+ * `token`: Stackdriver API key: mandatory,
  * `stackdriverApiTimeoutInMillis`: read timeout of the calls to Stackdriver HTTP API. Optional, default value: 1000.
- * `source`: Instance ID for the machine sending the data . Optional, if no instance ID is sent then the metrics will be custom metrics not associated with an ID
+ * `source`: Instance ID for the machine sending the data . Optional, if no instance ID is set then the metrics will be custom metrics not associated with an ID
  * `detectInstance`: Set to 'AWS' to try to auto-detect the ID of the Amazon EC2 instance that this code is running on using the local HTTP metadata service.  If source is specified it will take precedence. Optional.
 
 ### Sample configuration
@@ -17,8 +18,8 @@ Send metrics to [Stackdriver](https://custom-gateway.stackdriver.com/) monitorin
     {
         "@class": "org.jmxtrans.embedded.output.StackdriverWriter",
         "settings": {
-            "token": "YOUR STACKDRIVER API KEY",
-            "source": "i-00000000"
+            "token": "${stackdriver.apikey}",
+            "source": "${stackdriver.source}"
         }
     }
 ]
