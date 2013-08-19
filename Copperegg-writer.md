@@ -15,10 +15,10 @@ In the "OutputWriters" array, add the following block to enable the CopperEggWri
 
 Where:
 
-* `${CopperEgg.username}` is your CopperEgg username injected with a embedded-jmxtrans [Property Placeholder](Expression-Language)
-* `${CopperEgg.token}` is your CopperEgg API Key injected with a embedded-jmxtrans [Property Placeholder](Expression-Language)
-
-Please note that instead of using property pleceholder, you can directly inject the CopperEgg username and api keys.
+* `source`: name of your server, optional, default value is `#hostname#`,
+* `username`: your CopperEgg username, mandatory. In this sample, it is injected with a embedded-jmxtrans [Property Placeholder](Expression-Language) `${CopperEgg.username}`,
+* `token`: your CopperEgg API Key, mandatory. In this sample, it is injected with a embedded-jmxtrans [Property Placeholder](Expression-Language) `${CopperEgg.token}`,
+* `enabled`: flag to enable/disable the writer, optional, default value is `true`.
 
 ### Create a `copperegg_config.json` file
 
