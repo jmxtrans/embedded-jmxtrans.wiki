@@ -44,8 +44,8 @@ CSV, specifically [SuperCSV's Excel Preference](http://supercsv.sourceforge.net/
 
 Format:
 ```
-time, result1.name, result2.name, result3.name, ..., resultn.name
-epoch-in-seconds, result1.value, result2.value, result3.value, ..., resultn.value
+time,result1.name,result2.name,result3.name,...,resultN.name
+epoch-in-seconds,result1.value,result2.value,result3.value,...,resultN.value
 ```
 
 Sample output:
