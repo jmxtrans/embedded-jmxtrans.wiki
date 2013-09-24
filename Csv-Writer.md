@@ -37,3 +37,25 @@ The query can contain multiple MBeans by pattern matched ObjectName
    }
  ]
 ```
+
+## Output
+
+CSV, specifically [SuperCSV's Excel Preference](http://supercsv.sourceforge.net/apidocs/org/supercsv/prefs/CsvPreference.html#EXCEL_PREFERENCE) csv format.
+
+Format:
+```
+time, result1.name, result2.name, result3.name, ..., resultn.name
+epoch-in-seconds, result1.value, result2.value, result3.value, ..., resultn.value
+```
+
+Sample output:
+```
+time,jvm.memory.NonHeapMemoryUsage.committed,jvm.memory.NonHeapMemoryUsage.used,jvm.memory.HeapMemoryUsage.committed,jvm.memory.HeapMemoryUsage.used
+1379970971,75628544,68513144,687734784,103791112
+1379971001,75628544,68652896,687734784,161952032
+1379971031,75628544,68992112,687734784,171161296
+1379971061,75628544,68992112,687734784,173209120
+1379971091,75628544,69045808,687734784,175256944
+1379971105,75628544,69055536,687734784,195462800
+1379971105,75694080,69118464,687734784,197508960
+```
