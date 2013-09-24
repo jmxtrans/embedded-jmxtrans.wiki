@@ -1,0 +1,1 @@
+Output the results of a **single query only** to a csv file.
