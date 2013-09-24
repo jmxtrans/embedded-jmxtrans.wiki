@@ -1,7 +1,7 @@
 This output writer can ONLY be used on a per query basis, not in a global
 output writer configuration because this aggregates all of the different
 attributes returned by the query into a single line in a csv file, using the
-org.jmxtrans.embedded.QueryResult#getName() as the value of the header.
+name from the [QueryResult](https://github.com/jmxtrans/embedded-jmxtrans/blob/master/src/main/java/org/jmxtrans/embedded/QueryResult.java) as the value of the header.
 
 The query can contain multiple MBeans by pattern matched ObjectName
 
