@@ -8,6 +8,7 @@
 * ... [[SLF4J Writer]]
 * ... [[Stackdriver Writer]]
 * ... [[CopperEgg Writer]]
+* ... [[Csv Writer]]
 * ... [[Console Writer]]
 * **Integration**
 * ... [[Maven Setup]]
