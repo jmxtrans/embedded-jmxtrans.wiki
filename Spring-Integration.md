@@ -6,11 +6,11 @@ Declare bean:
        xmlns:context="http://www.springframework.org/schema/context"
        xsi:schemaLocation="...
 		http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-3.1.xsd
-		http://www.jmxtrans.org/schema/embedded http://www.jmxtrans.org/schema/embedded/jmxtrans-1.0.xsd">
+		http://www.jmxtrans.org/schema/embedded http://www.jmxtrans.org/schema/embedded/jmxtrans-1.1.xsd">
 
     <context:annotation-config/>
 
-    <jmxtrans:jmxtrans>
+    <jmxtrans:jmxtrans configuration-scan-period-in-seconds="30">
         <jmxtrans:configuration>classpath:jmxtrans.json</jmxtrans:configuration>
         <jmxtrans:configuration>classpath:org/jmxtrans/embedded/config/tomcat-6.json</jmxtrans:configuration>
         <jmxtrans:configuration>classpath:org/jmxtrans/embedded/config/jmxtrans-internals.json</jmxtrans:configuration>
