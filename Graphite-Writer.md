@@ -8,6 +8,7 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
  * `port`: listen port for the TCP Carbon Plain Text Protocol of the Graphite server. Optional, default value: `2003`.
  * `namePrefix`: prefix append to the metrics name. Optional, default value: `servers.#hostname#.`.
  * `enabled`: flag to enable/disable the writer. Optional, default value: `true`.
+ * `protocol`: protocol used to send data. Optional, possible values: `TCP`/`UDP`, default value: `TCP`.
 
 ## Sample configuration
 ```json
@@ -18,7 +19,8 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
       "host": "${graphite.host:localhost}",
       "port": "${graphite.port:2003}",
       "namePrefix": "${graphite.namePrefix:servers.#hostname#.}",
-      "enabled": "${graphite.enabled:true}"
+      "enabled": "${graphite.enabled:true}",
+      "protocol": "${graphite.protocol:UDP}"
     }
   }
 ]
