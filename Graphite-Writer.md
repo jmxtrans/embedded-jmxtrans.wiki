@@ -20,7 +20,7 @@ Send metrics to a [Graphite](http://graphite.wikidot.com/) server.
       "port": "${graphite.port:2003}",
       "namePrefix": "${graphite.namePrefix:servers.#hostname#.}",
       "enabled": "${graphite.enabled:true}",
-      "protocol": "${graphite.protocol:UDP}"
+      "protocol": "${graphite.protocol:TCP}"
     }
   }
 ]
