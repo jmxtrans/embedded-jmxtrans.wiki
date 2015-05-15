@@ -10,7 +10,6 @@ Send metrics to a [StatsD](https://github.com/etsy/statsd) daemon.
 
 ## Sample configuration
 ```json
-{
   "outputWriters": [
     {
       "@class": "org.jmxtrans.embedded.output.StatsDWriter",
@@ -20,6 +19,4 @@ Send metrics to a [StatsD](https://github.com/etsy/statsd) daemon.
       }
     }
   ]
-}
-]
 ````
