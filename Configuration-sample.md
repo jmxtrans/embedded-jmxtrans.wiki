@@ -23,7 +23,7 @@ Detailed sample
       "attribute": "Value",
       "resultAlias": "%name%",
       "resultNameStrategy": {
-        "replaceDotsInObjectName": true
+        "replaceDotsInObjectName": false
       }
     },
     {
