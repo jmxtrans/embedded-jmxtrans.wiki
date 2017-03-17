@@ -19,6 +19,14 @@ Detailed sample
       "attributes": ["CollectionCount", "CollectionTime"]
     },
     {
+      "objectName": "org:name=org.jmxtrans.*",
+      "attribute": "Value",
+      "resultAlias": "%name%",
+      "resultNameStrategy": {
+        "replaceDotsInObjectName": true
+      }
+    },
+    {
       "objectName": "java.lang:type=Memory",
       "resultAlias": "jvm.memory",
       "attributes": [
