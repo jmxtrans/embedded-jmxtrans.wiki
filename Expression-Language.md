@@ -21,6 +21,7 @@ ObjectName property values are escaped with the following rules:
 
 * If a value of a property is escaped with double quotes (see ```ObjectName.quote(value)```), the double quotes are removed from the EmbeddedJmxTrans resolved value (e.g. if ```"mydatasource"``` -> ```mydatasource```).
 * Non alpha-numeric letters are replaced by underscore: ```'_'``` (e.g. ```jdbc/my-datasource``` -> ```jdbc_my_datasource```).
+* It is possible to not escape dots ```'.'``` in ObjectNames by configuring resultNameStrategy to not escape dots
 
 *Sample of ObjectName property usage in query `resultAlias`*
 
@@ -42,6 +43,31 @@ Catalina:type=Resource,resourcetype=Context,path=/,host=localhost,class=javax.sq
 And `resultAlias` will be:
 ```
 tomcat.datasource.localhost._.jdbc_my_datasource
+```
+
+*Example configuration having dots in ObjectNames **not** replaced*
+```json
+{
+      "objectName": "org:name=org.jmxtrans.embedded.*",
+      "resultAlias": "%name%",
+      "attribute": "Value",
+      "resultNameStrategy": {
+        "replaceDotsInObjectName": true
+      }
+}
+```
+
+This will match all Objects with ObjectName starting with *org.jmxtrans.embedded.*
+
+An example `resultAlias` will look like:
+```
+org.jmxtrans.embedded.nested.metric
+```
+
+While in the past it would have been:
+
+```
+org_jmxtrans_embedded_nested_metric
 ```
 
 # Functions
